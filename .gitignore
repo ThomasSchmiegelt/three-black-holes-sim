@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Prozedural erzeugter Sternenhimmel-Cache (wird beim ersten Start automatisch erzeugt)
+assets/sky_*.png
+assets/*.ver
+
+# Laufzeit-Analyseprotokolle & lokale Recherche-Rohdateien
+analyse/*.csv
+recherche_ablage/
